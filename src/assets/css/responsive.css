@@ -1,0 +1,211 @@
+@media (max-width: 768px) {
+    .contact-info-box {
+        border-radius: 0 !important;
+    }
+
+    .footer-wrap .row {
+        flex-direction: column;
+        gap: 1.5rem;
+    }
+
+    .footer-logo-wrap img {
+        width: 100%;
+        max-width: 250px;
+    }
+
+    .promo-wrapper h2 {
+        font-size: 1.5rem;
+    }
+
+    .promo-wrapper p {
+        font-size: 1rem;
+    }
+
+    .btn-register {
+        width: 100%;
+        margin-top: 1rem;
+    }
+
+    .login-wrap {
+        background-color: #fff;
+        padding: 40px 50px;
+        box-shadow: 0 0 20px rgba(0, 0, 0, 0.1);
+        overflow-x: hidden;
+        width: 100%;
+        max-width: 80%;
+        height: 80vh;
+    }
+
+    .search-div {
+        padding-left: 0px !important;
+    }
+
+    .pickup-wrap {
+        margin: 0px 0;
+        width: 370px;
+        border-radius: 15px;
+        background-color: #ffffff;
+    }
+
+    .groupage-left {
+        width: 100% !important;
+        margin-bottom: 15px;
+    }
+
+    .shipping-wrap-box {
+        padding-left: 0px;
+        padding-right: 0px;
+    }
+
+    .home-country-selector {
+        width: 60%;
+        border-right: 1px solid #00000066;
+        padding: 0 0px;
+    }
+
+    .home-search-country {
+        cursor: pointer;
+        width: 40%;
+        padding: 0 0px;
+    }
+
+    .regerser-country-label {
+        margin-bottom: 55px;
+    }
+
+    .about-track {
+        margin-top: 8px;
+        font-size: 40px;
+        font-weight: none;
+        color: #012A52;
+    }
+
+    .about-title-head h3 {
+        font-size: 1.5rem;
+    }
+
+    .about-text p {
+        font-size: 0.95rem;
+    }
+
+    .about-track h5 {
+        font-size: 0.9rem;
+    }
+
+    .our-mission {
+        height: auto;
+        padding: 20px 0;
+    }
+
+    .our-mission p {
+        padding: 15px;
+        font-size: 18px;
+        line-height: 28px;
+        width: 100%;
+    }
+
+    .about-footer-img {
+        margin-top: 0;
+        margin-left: 0;
+        text-align: center;
+    }
+
+    .about-footer-img img {
+        width: 100%;
+    }
+
+    .about-footer-wrap {
+        width: 100% !important;
+        height: auto;
+        padding: 40px 20px 20px 20px;
+        margin: 10px 0;
+    }
+
+    .footer-list img {
+        height: 28px;
+    }
+
+    .footer-list .gap-3 {
+        gap: 1rem !important;
+    }
+
+    .hero-wrapper {
+        padding: 0px 0px 50px 0;
+    }
+
+    .mission-wrappr {
+        margin-top: 1px;
+    }
+
+    .search-result-wrap {
+        margin-left: 1px;
+    }
+
+    .login-tab-wrapper {
+        width: 100%;
+    }
+
+    .footer_img {
+        height: 60px;
+    }
+
+    .shipping-selection {
+        max-width: 100% !important;
+    }
+
+    .dashboard-offer-selection {
+        width: 90% !important;
+    }
+
+    .super-admin-offer {
+        width: 100% !important;
+    }
+
+    .user-offer-width {
+        width: 100% !important;
+    }
+}
+
+
+
+@media (max-width: 1370px) {
+    .about-footer-wrap {
+        background-color: #ffffff;
+        margin: 15px 10px;
+        padding: 10px 15px 0 20px;
+        width: 100%;
+        height: 270px;
+        border-radius: 20px;
+        text-align: left;
+    }
+}
+
+@media (max-width: 1200px) {
+    .testi-description-box{
+        height: 270px !important;
+    }
+}
+
+@media (max-width: 991px) {
+        .testi-description-box{
+        height: 330px !important;
+    }
+}
+
+@media (max-width: 900px) {
+        .testi-description-box{
+        height: 235px !important;
+    }
+}
+
+@media (max-width: 767px) {
+        .testi-description-box{
+        height: 310px !important;
+    }
+}
+
+@media (max-width: 701px) {
+        .testi-description-box{
+        height: 210px !important;
+    }
+}
